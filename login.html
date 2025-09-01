@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>로그인 — NO열정페이</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/assets/logo.svg" />
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 flex items-center justify-center">
+  <main class="card rounded-2xl p-6 border border-white/10 bg-slate-900 w-[420px] max-w-full">
+    <h1 class="text-xl font-bold">로그인</h1>
+    <p class="text-sm text-slate-400 mt-1">* 베타: 아직 실제 로그인은 동작하지 않습니다.</p>
+
+    <!-- [1] 소셜 로그인 자리 (추후 붙이기) -->
+    <div class="mt-4 grid gap-2">
+      <button class="px-3 py-2 rounded-lg bg-white text-black">Google로 계속</button>
+      <button class="px-3 py-2 rounded-lg bg-black border border-white/20">Apple로 계속</button>
+      <button class="px-3 py-2 rounded-lg bg-green-500 text-black">Naver로 계속</button>
+    </div>
+
+    <!-- [2] 이메일 로그인 폼 (형식만) -->
+    <form class="mt-6 grid gap-2">
+      <input class="px-3 py-2 rounded-lg bg-slate-800 border border-white/10" placeholder="이메일" />
+      <input class="px-3 py-2 rounded-lg bg-slate-800 border border-white/10" placeholder="비밀번호" type="password" />
+      <button class="mt-2 px-3 py-2 rounded-lg bg-emerald-400 text-black font-semibold">로그인</button>
+    </form>
+  </main>
+</body>
+</html>

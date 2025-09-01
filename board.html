@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- [1] 기본 메타 -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>채용/협업 게시판 — NO열정페이</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/assets/logo.svg" />
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <!-- [2] 상단 내비 -->
+  <nav class="sticky top-0 z-50 bg-black/30 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2 font-semibold">
+        <img src="/assets/logo.svg" alt="logo" class="w-6 h-6" />
+        <span>NO열정페이</span>
+      </a>
+      <div class="flex items-center gap-5 text-sm">
+        <a href="/board.html" class="hover:underline">게시판</a>
+        <a href="/about.html" class="hover:underline">소개</a>
+        <a href="/login.html" class="hover:underline">로그인</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- [3] 리스트 헤더 -->
+  <header class="max-w-6xl mx-auto w-full px-4 mt-8">
+    <h1 class="text-2xl md:text-3xl font-bold">채용/협업 게시판</h1>
+    <p class="text-sm text-slate-400 mt-1">* 베타: 현재는 정적 더미 데이터. 추후 DB 연동 예정.</p>
+  </header>
+
+  <!-- [4] 필터/검색 (정적 샘플) -->
+  <section class="max-w-6xl mx-auto w-full px-4 mt-6">
+    <div class="grid md:grid-cols-4 gap-3">
+      <input class="px-3 py-2 rounded-lg bg-slate-900 border border-white/10" placeholder="키워드" />
+      <select class="px-3 py-2 rounded-lg bg-slate-900 border border-white/10">
+        <option>보상형태(전체)</option>
+        <option>대물</option>
+        <option>공간대여</option>
+        <option>수익쉐어</option>
+        <option>현금</option>
+      </select>
+      <select class="px-3 py-2 rounded-lg bg-slate-900 border border-white/10">
+        <option>지역(전체)</option>
+        <option>서울</option>
+        <option>부산</option>
+        <option>대구</option>
+      </select>
+      <button class="px-3 py-2 rounded-lg bg-emerald-400 text-black font-semibold">검색</button>
+    </div>
+  </section>
+
+  <!-- [5] 공고 카드 리스트 -->
+  <main class="max-w-6xl mx-auto w-full px-4 my-8 grid md:grid-cols-2 gap-4">
+    <!-- [5-1] 카드 예시 -->
+    <article class="rounded-2xl border border-white/10 bg-slate-900 p-5">
+      <div class="flex items-center justify-between">
+        <h2 class="font-semibold">초기 스타트업 프론트엔드 협업</h2>
+        <span class="text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-300">공간대여</span>
+      </div>
+      <p class="text-sm text-slate-400 mt-1">보상: 사무실 주 2회 좌석 제공 + 론칭 보너스</p>
+      <p class="text-sm mt-3 line-clamp-3">설명: 리액트 경험자 우대. 주 1회 화상 미팅.</p>
+      <div class="mt-4 flex gap-2">
+        <a class="px-3 py-2 rounded-lg bg-emerald-400 text-black font-semibold" href="#">지원하기</a>
+        <a class="px-3 py-2 rounded-lg border border-white/15" href="#">상세보기</a>
+      </div>
+    </article>
+
+    <article class="rounded-2xl border border-white/10 bg-slate-900 p-5">
+      <div class="flex items-center justify-between">
+        <h2 class="font-semibold">브랜드 디자이너 파트너</h2>
+        <span class="text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-300">수익쉐어</span>
+      </div>
+      <p class="text-sm text-slate-400 mt-1">보상: 샘플 제작비 일부 지원 + 런칭 후 수익쉐어</p>
+      <p class="text-sm mt-3 line-clamp-3">설명: 패키지/웹 브랜드 경험 우대.</p>
+      <div class="mt-4 flex gap-2">
+        <a class="px-3 py-2 rounded-lg bg-emerald-400 text-black font-semibold" href="#">지원하기</a>
+        <a class="px-3 py-2 rounded-lg border border-white/15" href="#">상세보기</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- [6] 푸터 -->
+  <footer class="max-w-6xl mx-auto w-full px-4 mb-10 text-xs text-slate-500">
+    © 2025 NO열정페이 — Beta.
+  </footer>
+</body>
+</html>

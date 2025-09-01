@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>소개 — NO열정페이</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="/assets/logo.svg" />
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <nav class="sticky top-0 z-50 bg-black/30 backdrop-blur border-b border-white/10">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2 font-semibold">
+        <img src="/assets/logo.svg" alt="logo" class="w-6 h-6" />
+        <span>NO열정페이</span>
+      </a>
+      <a href="/board.html" class="text-sm hover:underline">게시판</a>
+    </div>
+  </nav>
+
+  <main class="max-w-3xl mx-auto px-4 mt-8 space-y-6">
+    <h1 class="text-2xl md:text-3xl font-bold">프로젝트 소개</h1>
+    <p class="text-slate-300">현금이 부족해도 공정한 대체 보상으로 함께 일하는 협업/채용 플랫폼의 베타 버전입니다.</p>
+
+    <section class="card rounded-2xl p-6 border border-white/10 bg-slate-900">
+      <h2 class="font-semibold mb-2">보상 방식</h2>
+      <ul class="list-disc list-inside text-sm text-slate-300 space-y-1">
+        <li>대물(예: 장비, 제품, 제작권)</li>
+        <li>공간 대여(예: 좌석/회의실)</li>
+        <li>수익쉐어(예: 매출 배분/보너스)</li>
+        <li>현금 혼합(가능 시)</li>
+      </ul>
+    </section>
+
+    <section class="card rounded-2xl p-6 border border-white/10 bg-slate-900">
+      <h2 class="font-semibold mb-2">로드맵</h2>
+      <ol class="list-decimal list-inside text-sm text-slate-300 space-y-1">
+        <li>정적 페이지 베타 출시 (오늘)</li>
+        <li>소셜 로그인 붙이기 (Google → Apple/Naver 순)</li>
+        <li>게시판 DB 연동 (Supabase/Firebase 중 택1)</li>
+        <li>공고 등록/지원 폼, 관리자 뷰</li>
+        <li>수익화 옵션 A/B 테스트</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="max-w-3xl mx-auto w-full px-4 my-10 text-xs text-slate-500">
+    © 2025 NO열정페이 — Beta.
+  </footer>
+</body>
+</html>

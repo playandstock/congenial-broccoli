@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- [1] 기본 메타/SEO 설정 -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NO열정페이 — 메인 (베타)</title>
+  <meta name="description" content="대물/공간/수익쉐어 등 현금 외 보상 기반 협업·채용 매칭 베타" />
+
+  <!-- [2] Tailwind CDN (스타일 프레임워크) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- [3] 파비콘/브랜드 -->
+  <link rel="icon" href="/assets/logo.svg" />
+
+  <style>
+    /* [4] 페이지 공통 스타일 (필요시 여기에 커스텀) */
+    :root {
+      --bg: #0f172a;   /* 남색 배경 */
+      --card: #111827; /* 카드 배경 */
+      --text: #e5e7eb; /* 본문 텍스트 */
+      --muted: #94a3b8;/* 보조 텍스트 */
+      --brand: #22c55e;/* 포인트 */
+    }
+    body{ background: var(--bg); color: var(--text); }
+    .card{ background: var(--card); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- [5] 상단 내비게이션: 페이지 추가 시 링크만 늘리면 됨 -->
+  <nav class="sticky top-0 z-50 bg-black/30 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2 font-semibold">
+        <img src="/assets/logo.svg" alt="logo" class="w-6 h-6" />
+        <span>NO열정페이</span>
+      </a>
+      <div class="flex items-center gap-5 text-sm">
+        <a href="/board.html" class="hover:underline">채용/협업 게시판</a>
+        <a href="/about.html" class="hover:underline">소개</a>
+        <a href="/login.html" class="hover:underline">로그인</a>
+        <!-- [5-1] 새 페이지를 만들면 여기 링크만 추가 -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- [6] 히어로 섹션: 핵심 메시지/CTA -->
+  <header class="max-w-6xl mx-auto w-full px-4 mt-10">
+    <div class="grid md:grid-cols-2 gap-6 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+          현금이 없어도, <span class="text-[var(--brand)]">공정한 보상</span>으로 함께 일하기.
+        </h1>
+        <p class="mt-4 text-[var(--muted)]">
+          대물·공간 대여·수익쉐어 등 다양한 보상 방식으로 팀을 꾸미는 채용/협업 플랫폼 (베타)
+        </p>
+        <div class="mt-6 flex gap-3">
+          <a href="/board.html" class="px-4 py-2 rounded-xl bg-[var(--brand)] text-black font-semibold">공고 보러가기</a>
+          <a href="/about.html" class="px-4 py-2 rounded-xl border border-white/20">프로젝트 소개</a>
+        </div>
+      </div>
+      <div class="card rounded-2xl p-6 border border-white/10">
+        <h2 class="font-semibold mb-2">오늘의 인기 공고</h2>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start gap-2">
+            <span class="mt-1 inline-block w-1.5 h-1.5 bg-[var(--brand)] rounded-full"></span>
+            <div>
+              <p class="font-medium">초기 스타트업 프론트엔드 협업</p>
+              <p class="text-[var(--muted)]">보상: 사무실 주 2회 좌석 제공 + 론칭 보너스</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="mt-1 inline-block w-1.5 h-1.5 bg-[var(--brand)] rounded-full"></span>
+            <div>
+              <p class="font-medium">브랜드 디자이너 파트너</p>
+              <p class="text-[var(--muted)]">보상: 샘플 제작비 + 런칭 후 수익쉐어</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- [7] 광고 영역 (옵션): 애드센스 승인 후 주석 해제하고 data-ad-slot 교체 -->
+  <!--
+  <section class="max-w-6xl mx-auto w-full px-4 my-10">
+    <div class="card rounded-2xl p-6 border border-white/10">
+      <h2 class="font-semibold mb-2">스폰서</h2>
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+           data-ad-slot="XXXXXXXXXX"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+  </section>
+  -->
+
+  <!-- [8] 푸터 -->
+  <footer class="mt-auto">
+    <div class="max-w-6xl mx-auto w-full px-4 py-10 text-xs text-[var(--muted)]">
+      © 2025 NO열정페이 — Beta. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- [9] 필요 스크립트(예: 추후 분석/로그인 SDK) -->
+  <!-- <script src="/js/app.js"></script> -->
+</body>
+</html>
